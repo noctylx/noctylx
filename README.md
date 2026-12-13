@@ -6,4 +6,4 @@
 
 我写了一个自托管的通知服务 [Ringlet](https://github.com/noctylx/ringlet)，用它把 Agent 和脚本的消息发到手机或群聊。
 
-[主页源码](https://github.com/noctylx/homepage) · [信标设计语言](https://github.com/noctylx/design) · [✉︎ 联系我](mailto:noctylx@outlook.com)
+[个人主页](https://www.noctylx.top/) · [✉︎ 联系我](mailto:noctylx@outlook.com)
